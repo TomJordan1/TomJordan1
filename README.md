@@ -1,10 +1,14 @@
-<div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=wave&color=0:8B1E3F,100:202020&height=170&section=header&text=JordTom&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Engineering%20%C2%B7%20AI%20%C2%B7%20Cybersecurity&descSize=14&descAlignY=68"
-    width="100%"
-    alt="Tom Pérez"
-  />
-</div>
+<table align="center">
+  <tr>
+    <td align="center">
+      <h1>JordTom</h1>
+      <p>Software Engineering · AI · Cybersecurity</p>
+    </td>
+    <td align="center">
+      <img src="./CodeCat.gif" width="100" alt="CodeCat" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://img.shields.io/badge/UNI-Lima%2C%20Per%C3%BA-8B1E3F?style=flat-square&labelColor=202020" />
@@ -32,20 +36,8 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
-```javascript
-#include <bits/stdc++.h>
-#include <life.hpp>
-
-using namespace std;
-
-int main() {
-    while (life::is_ongoing()) {
-        life::learn();
-        life::build();
-        life::repeat();
-    }
-    return 0;
-}
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=600&pause=150&repeat=false&color=E6EDF3&background=161B22&multiline=true&separator=%7C&width=460&height=245&lines=%23include+%3Cbits%2Fstdc%2B%2B.h%3E%7C%23include+%3Clife.hpp%3E%7Cusing+namespace+std;%7Cint+main()+%7B%7C%C2%A0%C2%A0%C2%A0%C2%A0while+(life%3A%3Ais_ongoing())+%7B%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0life%3A%3Alearn();%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0life%3A%3Abuild();%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0life%3A%3Arepeat();%7C%C2%A0%C2%A0%C2%A0%C2%A0%7D%7C%C2%A0%C2%A0%C2%A0%C2%A0return+0;%7C%7D%7C%2F%2F+%C2%BFalguien+leer%C3%A1+esto%3F" alt="life.cpp" />
+</p>
 
 
