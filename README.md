@@ -1,8 +1,7 @@
-<h1 align="center">
-  JordTom
-  <img src="./CodeCat.gif" width="130" alt="CodeCat" />
-</h1>
-<p align="center">Software Engineering · AI · Cybersecurity</p>
+<p align="center">
+  <img src="./title.svg" height="160" alt="JordTom" />
+  <img src="./CodeCat.gif" height="160" alt="CodeCat" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/UNI-Lima%2C%20Per%C3%BA-8B1E3F?style=flat-square&labelColor=202020" />
