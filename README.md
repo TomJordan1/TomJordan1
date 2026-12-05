@@ -1,14 +1,8 @@
-<table align="center">
-  <tr>
-    <td align="center">
-      <h1>JordTom</h1>
-      <p>Software Engineering · AI · Cybersecurity</p>
-    </td>
-    <td align="center">
-      <img src="./CodeCat.gif" width="100" alt="CodeCat" />
-    </td>
-  </tr>
-</table>
+<h1 align="center">
+  JordTom
+  <img src="./CodeCat.gif" width="55" alt="CodeCat" />
+</h1>
+<p align="center">Software Engineering · AI · Cybersecurity</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/UNI-Lima%2C%20Per%C3%BA-8B1E3F?style=flat-square&labelColor=202020" />
