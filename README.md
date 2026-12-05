@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=600&pause=150&repeat=false&color=E6EDF3&background=161B22&multiline=true&separator=%7C&width=460&height=260&lines=%23include+%3Cbits%2Fstdc%2B%2B.h%3E%7C%23include+%3Clife.hpp%3E%7Cusing+namespace+std;%7Cint+main()+%7B%7C%C2%A0%C2%A0%C2%A0%C2%A0while+(life%3A%3Ais_ongoing())+%7B%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0life%3A%3Alearn();%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0life%3A%3Abuild();%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0life%3A%3Arepeat();%7C%C2%A0%C2%A0%C2%A0%C2%A0%7D%7C%C2%A0%C2%A0%C2%A0%C2%A0return+0;%7C%7D%7C%2F%2F+%C2%BFalguien+leer%C3%A1+esto%3F" alt="life.cpp" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=600&pause=150&repeat=false&color=E6EDF3&background=161B22&multiline=true&separator=%7C&width=300&height=242&lines=%C2%A0%C2%A0%23include+%3Cbits%2Fstdc%2B%2B.h%3E%7C%C2%A0%C2%A0%23include+%3Clife.hpp%3E%7C%C2%A0%C2%A0using+namespace+std;%7C%C2%A0%C2%A0int+main()+%7B%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0while+(life%3A%3Ais_ongoing())+%7B%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0life%3A%3Alearn();%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0life%3A%3Abuild();%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0life%3A%3Arepeat();%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%7D%7C%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0return+0;%7C%C2%A0%C2%A0%7D%7C%C2%A0%C2%A0%2F%2F+%C2%BFalguien+leer%C3%A1+esto%3F" alt="life.cpp" />
 </p>
 
 
