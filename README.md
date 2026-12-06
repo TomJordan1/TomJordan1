@@ -1,6 +1,6 @@
 <p align="center">
   <img src="./title.svg" height="160" alt="JordTom" />
-  <img src="./CodeCat.gif" height="160" alt="CodeCat" />
+  <img src="./CodeBird.gif" height="160" alt="CodeBird" />
 </p>
 
 <p align="center">
